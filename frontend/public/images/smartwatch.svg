@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Smart watch">
+  <rect width="400" height="300" fill="#CFF1E4"/>
+  <ellipse cx="200" cy="272" rx="90" ry="9" fill="#0F1B2D" opacity=".08"/>
+  <rect x="166" y="14" width="68" height="90" rx="14" fill="#0F1B2D"/>
+  <rect x="166" y="196" width="68" height="90" rx="14" fill="#0F1B2D"/>
+  <rect x="142" y="78" width="116" height="144" rx="34" fill="#0F1B2D"/>
+  <rect x="152" y="88" width="96" height="124" rx="26" fill="#F2F4F7"/>
+  <rect x="258" y="128" width="8" height="30" rx="4" fill="#0F1B2D"/>
+  <circle cx="200" cy="150" r="38" fill="none" stroke="#1F9D74" stroke-width="8" stroke-dasharray="170 70" stroke-linecap="round" transform="rotate(-90 200 150)"/>
+  <path d="M200 150 V128 M200 150 L216 160" stroke="#0F1B2D" stroke-width="6" stroke-linecap="round"/>
+</svg>

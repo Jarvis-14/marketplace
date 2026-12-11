@@ -1,0 +1,10 @@
+@"
+node_modules
+dist
+npm-debug.log
+.env
+.env.*
+!.env.example
+.git
+.gitignore
+"@ | Set-Content -Path frontend\.dockerignore -Encoding UTF8

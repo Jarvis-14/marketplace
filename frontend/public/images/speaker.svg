@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Bluetooth speaker">
+  <rect width="400" height="300" fill="#FFEFB5"/>
+  <ellipse cx="200" cy="262" rx="120" ry="9" fill="#0F1B2D" opacity=".08"/>
+  <rect x="86" y="80" width="228" height="170" rx="42" fill="#0F1B2D"/>
+  <g fill="#FFEFB5" opacity=".9">
+    <circle cx="140" cy="130" r="6"/><circle cx="170" cy="130" r="6"/><circle cx="200" cy="130" r="6"/><circle cx="230" cy="130" r="6"/><circle cx="260" cy="130" r="6"/>
+    <circle cx="140" cy="160" r="6"/><circle cx="170" cy="160" r="6"/><circle cx="200" cy="160" r="6"/><circle cx="230" cy="160" r="6"/><circle cx="260" cy="160" r="6"/>
+    <circle cx="140" cy="190" r="6"/><circle cx="170" cy="190" r="6"/><circle cx="200" cy="190" r="6"/><circle cx="230" cy="190" r="6"/><circle cx="260" cy="190" r="6"/>
+  </g>
+  <path d="M140 80 V62 a60 24 0 0 1 120 0 V80" fill="none" stroke="#B8860B" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="200" cy="226" r="9" fill="#E8A400"/>
+</svg>

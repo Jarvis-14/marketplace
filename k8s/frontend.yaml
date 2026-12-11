@@ -1,0 +1,38 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: marketplace-frontend
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: marketplace-frontend
+  template:
+    metadata:
+      labels:
+        app: marketplace-frontend
+    spec:
+      containers:
+        - name: frontend
+          image: pozhilantk/marketplace-frontend:v1
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 5173
+          env:
+            - name: VITE_API_URL
+              value: http://localhost:30081
+
+---
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: marketplace-frontend
+spec:
+  type: LoadBalancer
+  selector:
+    app: marketplace-frontend
+  ports:
+    - port: 80
+      targetPort: 5173
+      protocol: TCP
