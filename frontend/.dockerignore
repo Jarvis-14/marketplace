@@ -1,4 +1,3 @@
-@"
 node_modules
 dist
 npm-debug.log
@@ -7,4 +6,3 @@ npm-debug.log
 !.env.example
 .git
 .gitignore
-"@ | Set-Content -Path frontend\.dockerignore -Encoding UTF8

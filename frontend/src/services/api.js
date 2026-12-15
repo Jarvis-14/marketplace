@@ -21,10 +21,10 @@ async function request(path, options) {
   }
   return data;
 }
-export const getProducts = () => request('/api/products');
-export const getOrder = (id) => request(`/api/orders/${id}`);
+export const getProducts = () => request('/products');
+export const getOrder = (id) => request(`/orders/${id}`);
 export const createOrder = (order) =>
-  request('/api/orders', {
+  request('/orders', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(order),

@@ -31,3 +31,9 @@ Thumbs.db
 
 # Kubernetes secrets
 k8s/postgres-secret.yaml
+
+# Local database backups
+marketplace.dump
+
+# PostgreSQL recovery backups
+database/recovery/
